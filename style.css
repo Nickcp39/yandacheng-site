@@ -1509,3 +1509,26 @@ a.project-card-link:hover {
     align-self: flex-start;
   }
 }
+
+/* ============================================================
+   Progressive enhancement (modern-web-guidance)
+   跨页面切换动画 + 文字换行优化，均为渐进增强，老浏览器自动忽略
+   ============================================================ */
+
+/* 页面切换平滑过渡（Cross-Document View Transitions） */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+/* 标题换行均衡，避免孤字成行 */
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+/* 长文段落尾行优化 */
+.blog-container main p,
+.home-lead {
+  text-wrap: pretty;
+}

@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="style_loading.css" />
+  <link rel="stylesheet" href="style_effects.css" />
 </head>
 <body class="home-page">
 <div id="navbar-placeholder"></div>
@@ -51,13 +52,19 @@
   <div class="container">
 
     <section class="home-hero profile-card fade-in-on-scroll" aria-label="Profile">
-      <img src="files/yandacheng_profieimage.jpg" alt="Yanda Cheng" class="home-profile-pic" width="180" height="180" data-i18n-alt="nav.logo">
+      <div class="fx-aurora" aria-hidden="true"><span class="fx-b1"></span><span class="fx-b2"></span><span class="fx-b3"></span></div>
+      <img src="files/yandacheng_profieimage.jpg" alt="Yanda Cheng" class="home-profile-pic" width="180" height="180" fetchpriority="high" data-i18n-alt="nav.logo">
       <div class="profile-info">
         <h1 data-i18n="nav.logo">Yanda Cheng</h1>
         <p class="profile-role" data-i18n="home.profile.role">Machine Learning Engineer at HydroSense</p>
         <p class="profile-email"><a href="mailto:nickcp39@gmail.com" data-i18n="home.profile.email">nickcp39@gmail.com</a></p>
         <div class="profile-links">
-          <a href="/files/yanda_cheng_resume_V0312_CNEN.pdf" class="pill" target="_blank" rel="noopener noreferrer"><span data-i18n="common.resume">Resume</span></a>
+          <a href="/files/yanda_cheng_resume_V0312_CNEN.pdf" class="pill pill-shimmer" target="_blank" rel="noopener noreferrer">
+            <span class="spark-container" aria-hidden="true"><span class="spark"></span></span>
+            <span data-i18n="common.resume">Resume</span>
+            <span class="highlight" aria-hidden="true"></span>
+            <span class="backdrop" aria-hidden="true"></span>
+          </a>
           <a href="https://github.com/nickcp39" class="pill">GitHub</a>
           <a href="https://scholar.google.com/citations?user=XXXXX" class="pill">Google Scholar</a>
           <a href="https://www.linkedin.com/in/yanda-cheng-4888a216b/" class="pill">LinkedIn</a>
@@ -70,6 +77,24 @@
       <p class="home-lead fade-in-on-scroll">
         I am a Senior Engineer and Team Manager with 8 years of experience at HydroTech, specializing in <strong>IoT sensor development</strong>, <strong>hardware engineering</strong>, and <strong>AWS cloud-based data analytics</strong>. I lead teams in building end-to-end sensor systems—from hardware prototyping to cloud infrastructure deployment—using machine learning for real-time data processing and predictive analytics.
       </p>
+    </section>
+
+    <section class="home-skills fade-in-on-scroll" aria-labelledby="skills-heading">
+      <h2 id="skills-heading" class="section-title" data-i18n="home.skills.title">Focus Areas</h2>
+      <div class="fx-marquee">
+        <div class="fx-marquee-track">
+          <span class="fx-marquee-item">IoT Sensor Development</span><span class="fx-marquee-item">Hardware Engineering</span><span class="fx-marquee-item">AWS Cloud Infrastructure</span><span class="fx-marquee-item">Machine Learning</span><span class="fx-marquee-item">Predictive Analytics</span><span class="fx-marquee-item">Real-time Data Processing</span><span class="fx-marquee-item">Robotics</span><span class="fx-marquee-item">Cloud Deployment</span>
+        </div>
+        <div class="fx-marquee-track" aria-hidden="true">
+          <span class="fx-marquee-item">IoT Sensor Development</span><span class="fx-marquee-item">Hardware Engineering</span><span class="fx-marquee-item">AWS Cloud Infrastructure</span><span class="fx-marquee-item">Machine Learning</span><span class="fx-marquee-item">Predictive Analytics</span><span class="fx-marquee-item">Real-time Data Processing</span><span class="fx-marquee-item">Robotics</span><span class="fx-marquee-item">Cloud Deployment</span>
+        </div>
+        <div class="fx-marquee-track" aria-hidden="true">
+          <span class="fx-marquee-item">IoT Sensor Development</span><span class="fx-marquee-item">Hardware Engineering</span><span class="fx-marquee-item">AWS Cloud Infrastructure</span><span class="fx-marquee-item">Machine Learning</span><span class="fx-marquee-item">Predictive Analytics</span><span class="fx-marquee-item">Real-time Data Processing</span><span class="fx-marquee-item">Robotics</span><span class="fx-marquee-item">Cloud Deployment</span>
+        </div>
+        <div class="fx-marquee-track" aria-hidden="true">
+          <span class="fx-marquee-item">IoT Sensor Development</span><span class="fx-marquee-item">Hardware Engineering</span><span class="fx-marquee-item">AWS Cloud Infrastructure</span><span class="fx-marquee-item">Machine Learning</span><span class="fx-marquee-item">Predictive Analytics</span><span class="fx-marquee-item">Real-time Data Processing</span><span class="fx-marquee-item">Robotics</span><span class="fx-marquee-item">Cloud Deployment</span>
+        </div>
+      </div>
     </section>
 
     <section class="home-news section-alt fade-in-on-scroll" aria-labelledby="news-heading">

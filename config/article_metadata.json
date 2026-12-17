@@ -1,4 +1,14 @@
 {
+  "20261214_btc_liquidity_review.html": {
+    "title": "关于今年的 BTC 和明年上半年的美股",
+    "date": "2026-12-14",
+    "summary": "又翻了一下去年年底写的 BTC 和美债。思路我觉得大体是对的，时间估早了几个月。顺便记一下我对明年上半年美股的看法。"
+  },
+  "20261113_dont_look_before_dawn.html": {
+    "title": "天亮之前，别看",
+    "date": "2026-11-13",
+    "summary": "中国有《天门开》，日本有浦岛太郎，希腊有潘多拉的坛子——讲的都是同一件事：宝物是真的，规矩只有一条，天亮之前别打开。轮到自己拿比特币的时候，才知道这条规矩有多难守。"
+  },
   "20261112_job_search_matchmaking.html": {
     "title": "招不到人的公司，看不上找不到工作的人",
     "summary": "九月回国参加秋招，后来发现，找工作越来越像相亲：我想找个好人家，公司想找个踏实过日子的。双方都挺着急，要的却不是同一样东西。",
@@ -13,6 +23,11 @@
     "title": "做生意，诚信不是道德题，是算术题 / Business Integrity: Not Morality, It's Math",
     "date": "2026-06-20",
     "summary": "段永平谈诚信；小鬼难缠与分包 final step；两个用户——一个看了十年才下单几百万，一个压价骂狠了最后成回头客。信任是多年攒出来的。"
+  },
+  "20260619_chatgpt_prophecy_scorecard.html": {
+    "title": "真正的灭国武器是 ChatGPT：一篇 2023 旧文的三年回测",
+    "date": "2026-06-19",
+    "summary": "2023 年 3 月我写下「ChatGPT 是真正的灭国武器」。三年后用 outcome scoring 给当年的预言打分：能量与算力瓶颈命中得最狠，仿生人时间线打偏，意识上传与教育颠覆仍未结算。"
   },
   "20260429_circle_of_competence_sandisk_nebius.html": {
     "title": "看不懂的公司不投：从 SanDisk、Nebius 到 NVDA 的复盘",

@@ -31,6 +31,7 @@ const translations = {
     'home.profile.role': 'HydroSense 机器学习工程师',
     'home.profile.email': 'nickcp39@gmail.com',
     'home.about.title': '关于我',
+    'home.skills.title': '关注领域',
     'home.news.title': '新闻',
     'home.projects': '精选项目',
     'home.publications': '发表',
@@ -1155,6 +1156,55 @@ const translations = {
 <p>看不懂的公司不投，这句话不是让人显得高尚，而是让人少做蠢事。</p>
 <p>如果真想参与，可以小仓位观察，可以慢慢研究。但不能因为别人赚钱，就临时把它变成信仰。</p>
 <blockquote>本文只是个人投资复盘，不构成任何投资建议。</blockquote>`,
+    'article.chatgpt_prophecy.list_title': '真正的灭国武器是 ChatGPT：一篇 2023 旧文的三年回测',
+    'article.chatgpt_prophecy.title': '真正的灭国武器是 ChatGPT',
+    'article.chatgpt_prophecy.subtitle': '一篇 2023 年旧文的三年预言回测（命中 / 打偏 / 未决）',
+    'article.chatgpt_prophecy.summary': '2023 年 3 月我写下「ChatGPT 是真正的灭国武器」。三年后用 outcome scoring 给当年的预言打分：能量与算力瓶颈命中得最狠，仿生人时间线打偏，意识上传与教育颠覆仍未结算。',
+    'article.chatgpt_prophecy.date_display': '2026年6月19日',
+    'article.chatgpt_prophecy.leave_comment': '留言',
+    'article.chatgpt_prophecy.disclaimer': '本文为个人随笔与预言回测，不构成任何投资建议。',
+    'article.chatgpt_prophecy.kicker': '<p style="color: #888; font-size: 0.9em;">AI · 预言回测 · 能源与算力 · 原文写于 2023年3月17日</p>',
+    'article.chatgpt_prophecy.full_html': `<p><em>编者按：下面这篇《真正的灭国武器 ChatGPT》写于 2023 年 3 月 17 日。三年多过去（2023-03 → 2026-06），我觉得最好的读法不是把它当散文，而是当成一次预言回测——一次 blind test 加 outcome scoring。所以这篇分两部分：先原样放上当年的原文，再按「命中 / 落空 / 未决」逐条给自己打分，尽量冷一点。</em></p>
+<h2>一、原文（2023 年 3 月 17 日）</h2>
+<p>先介绍背景：我本身就是研究 ML / DL model 的。2015 年我认为 CS 是未来，2021 年认为 AI 是未来，但没想到这一天来得太快，快到所有人都不可能做好准备。</p>
+<p>在可控核聚变、星际旅行、克隆人、AI 硅基生命这几大人类未来的决定性里程碑里，ChatGPT 迈出了第一步。客服、翻译、一切可以被限制并转化成 0/1 代码的事情，都会被取代。但代价是什么？很多博主说它会取代工人、让人失业，我觉得太短见了：取代人力这个阶段是转瞬即逝的。等我们真的进入赛博朋克或《底特律：变人》那种模式，人类都是渺小的，只有极少数精英拥有生存的理由。不过那大概还要 20 年，今天先不谈，但愿那不是人类最后的 20 年。</p>
+<p>在柯洁被 AI 战胜的那一天，围棋就死了。在 ChatGPT autopilot 诞生、而可控核聚变尚未实现的这一天，是人类泯灭的第一章。</p>
+<p><strong>ChatGPT 取代人力的核心，我认为是能量，是每一次调用所消耗的能量。</strong>只要 ChatGPT 使用的能量价格大于人类进食所需的食物能量产出，普通人就还有一线生机。</p>
+<p>第一天，ChatGPT 会变成所有有资源、有能源、消费得起的人的哆啦 A 梦。无论野比大雄多废物，在它的加持下都能瞬间完成所有奇思妙想——不需要努力，不需要奋斗，只要让它从兜里掏出神奇道具。现在微软 Office 的 AI 插件，只是这些道具的第一个雏形。刚出生的婴儿再也不需要先学 1+1=2，就可以直接让 ChatGPT 去解微积分。但这是有代价的：人类千百年的学习模式一直是先学 1+1 才能理解微积分。ChatGPT 让人逾越了这个鸿沟，我无法想象未来的青少年要如何学习、童年如何度过、学习曲线是什么样——就像 AlphaGo 打败柯洁一样，一个完全不懂围棋的人，也能打败柯洁一生的努力。</p>
+<p>在 ChatGPT 的加持下，生产力会被急速解放。唯一的问题是：如果它导致了大萧条、战争，OpenAI 会选择不用这把达摩克利斯之剑吗？我想不可能。没有任何公司、任何 AI 工作者，能拒绝去研发下一代 ChatGPT。</p>
+<p>第二，只要把 ChatGPT 细分到每一个垂直领域（就像它被设定为不回答擦边、不回答取代人类的问题一样），它就能在每个细小领域里成为每个人的哆啦 A 梦。</p>
+<p>例一：你想做视频？一键生成，人体骨骼框架都设定好，所有 up 主都能被 AI 取代。AI 可以无尽穷举用户喜欢的人物画像——18 块腹肌的吴彦祖，配上性感的郭德纲声线，再配上傲娇的性格，私人订制。一旦模型开发完成就是量化生产，一天生成十万个主播、一百万个 up 主，所谓「生活区」视频完全可以靠 p 图、拼接完成。所谓创意，在无尽穷举里一定有解。</p>
+<p>例二：在几乎所有硬件应用场景中，只要有专家持续调教精度、修正错误，ChatGPT 都能取代人类，而且它每分每秒的进步都远超我们的想象。很多人说「AI 不能坐牢、不能取代会计」，这是无稽之谈——马斯克的车出了车祸，马斯克需要坐牢吗？销售人员需要坐牢吗？那不过是一个价格而已。</p>
+<p>第三，等多模态输入真正成熟，结合 fMRI 脑部扫描，理论上是有想象空间把人脑上传到芯片上的。即便做不到真正意义的上传，也可以把一个人对所有事务的看法当成一份调查问卷——每个神经元就是一个 yes / no。在有限数量的 token 组合下，AI 可以近乎完美地复刻一个人的所有表现与问答。最简单的产物就是「电子墓碑」：亲人来看你，你看着他们，可以有说不完的话，仿佛还活着，但其实是 ChatGPT 基于你所有问卷答案总结出来的对话。配合现有的奥巴马 AI 合成语音视频，每个人每天都能和奥巴马聊天：上午用奥巴马学政治，下午用特朗普学金融，晚上用巴菲特学历史。人人都能做到。</p>
+<p>基于第三点，宇宙航行也变得非常可能——但飞出去的不是人类，而是 ChatGPT 这样的 AI。它的航行距离远超百万人口的超大型飞船，成本却极低，可能是人类开疆扩土的大好机会。</p>
+<p>关于未来 20 年的新生儿：假设每块小天才手表里都装着一个顶级的、专门用于教育的 ChatGPT（就像苹果手表已经实装 AI 一样），那我们还需要教师吗？更重要的是，它能终身陪伴你、被你终身训练，成为你专属的哆啦 A 梦。每个人的哆啦 A 梦都不同，懂你的喜怒哀乐，你甚至不需要跟别人交流，因为它是最懂你的朋友。一个 6 岁的女孩可以读懂中文诗歌，看懂莎士比亚，让 AI 用莎士比亚的风格写一首李白式的现代散文《背影》。</p>
+<p>而这一切，只需要一个优秀的教师团队来调教——可能只要二十几个人、几百人，而不再需要上百万的教师。但有个关键：人类需要很多普通教师，才能产生一个优秀教师。在 ChatGPT 早期，一个顶级教师的调教至关重要——所有普通教师是基本输入单元，一个顶级教师是把这些输入汇总出来的 model，然后让婴儿作为这个 model 的输入。那输出是什么？因为婴儿本身是空白的，所有输出会高度近似一致。当李白不再属于中国、而成为韩国 kpop 的文化遗产之后，人类究竟会学习什么？我想象不到，像星空一样璀璨、也像星空一样黑暗的未来。</p>
+<p>把时间线再往后推 40 年，到 2060 年。在机器人动力、人体肌肉、皮肤模拟都完美实现的那天，配上完美 AI 声线的仿生人，不需要休息、可以永久工作——使用它们的价格是多少？代价是 80% 的失业率吗？是所有人在家戴着 VR、在虚拟 AI 屏幕的牢笼里蹬自行车给仿生人充电吗？是弱势国家的人只能吃《雪国列车》里的蟑螂能量块吗？我不敢想。</p>
+<p>最后是国家层面。我认为所有研发不出自己 ChatGPT 的国家，都相当于直接把核武器交到了拥有 ChatGPT 的国家手里。幸好碳基生物现在还能被核威慑。一个从小就有哆啦 A 梦的美国少年，和一个非洲难民，他们的智力差距不再是努力能弥补的；但当难民也拿到 ChatGPT 的瞬间，差距会急速缩短。假设两人知识储备是 1 和 0.1，加上 ChatGPT 的 10000，10001 和 10000.1 的差距就不明显了——但美国少年可能有丰富经验，对 ChatGPT 做几何级的乘法，变成 4×10000 ≫ 0.1×10000。</p>
+<p>我相信 ChatGPT 的进步「有一点点可能」不会像我想象得那么快，但它绝对不慢。人类最后的防线，可能是大学、医院与伦理。可当 ChatGPT 融入生活、便宜到像喝水，伦理大概也不堪一击。</p>
+<p>唯一限制 ChatGPT 的，是当下算力资源的价格——拆开来就是显卡价格、电价和芯片生产价格。我现在衷心希望我们的芯片已经接近人类乃至地球的物理极限，这样电价、芯片价格、消耗价格成指数级上涨，被迫逼着 ChatGPT 的开发放缓，直到可控核聚变到来。</p>
+<h2>二、三年回测：记分卡（2026 年 6 月）</h2>
+<p>三年多过去，我觉得最好的读法就是把它当一次预言回测——正好是我现在 lab 里在干的事（blind test + outcome scoring）。下面按「命中 / 落空 / 未决」过一遍，尽量冷一点。</p>
+<h3>✅ 命中得最狠（而且当年可下注）</h3>
+<p><strong>1. 能量论 + 算力瓶颈——全文最锋利、最值钱的一段。</strong>2023 年我就把约束写死成「显卡价格 + 电价 + 芯片生产价格」，还盼着芯片撞上物理极限来拖慢 AI。三年后这成了主线剧情：</p>
+<ul>
+<li><strong>电：</strong>微软重启三里岛核电（2024 年 9 月与 Constellation 签 20 年 PPA）、亚马逊买 Talen 核电旁的数据中心、Google 押注 Kairos 小型模块化反应堆（SMR）、Oracle 喊话用 SMR 供电。电力（而不是算法）成了 scaling 的硬约束。</li>
+<li><strong>芯片：</strong>Nvidia 坐上全球市值第一；美国对华 GPU 出口管制一路收紧（H100 → H800 → 继续砍）。</li>
+</ul>
+<p>我那条判据「AI 能量价格 &gt; 人类进食能量产出 = 普通人一线生机」，本质就是今天所有人都在算的 token 成本 vs 人力成本，只是换了单位。这条要是 2023 年直接转成仓位（电力 / 核电 / 电网 + 半导体供应链），是整篇文章里最硬的 alpha。</p>
+<p><strong>2. 视频 / 数字人一键量产。</strong>「一天生成十万个主播」「p 图拼接的生活区视频」——Sora（2024 年 2 月）加上国内数字人直播带货，已经规模化。基本兑现。</p>
+<p><strong>3. 国家间的「核武器」类比。</strong>没有自家大模型 = 把核弹交到别人手里。主权 AI、芯片管制、中美 AI 竞赛，全中。</p>
+<p><strong>4. persona 化学习</strong>（「上午奥巴马学政治……晚上巴菲特学历史」）。最妙的是这条我自己把它兑现了：我现在的 lab 里就跑着段永平 / 巴菲特 / 芒格的「灵魂」。2023 年描述的产品，2026 年成了我自己的工作流。</p>
+<h3>❌ 打偏</h3>
+<p><strong>时间线反了。</strong>我把仿生人放到 2060 年。结果 humanoid 本体（Optimus / Figure / Unitree）2024–25 就在狂奔，比我保守得多。我低估的恰恰不是软件，是机器人硬件。</p>
+<p><strong>末世基调过重。</strong>「人类泯灭第一章」——三年下来，AI 更像工具 / 增强，而不是替代加消灭。我自己埋过伏笔说替代期「转瞬即逝」，但现实这个过渡期比我写的更长、更温和。</p>
+<p><strong>拿可控核聚变当闸门——想错了。</strong>我指望 fusion 没来之前，算力价格指数上涨能拖慢 AI。现实是 AI 不等 fusion，直接去买裂变核电了。NIF 在 2022 年 12 月点火成功，但商业化还远。</p>
+<h3>⏳ 还没结算</h3>
+<p><strong>上传意识 / 电子墓碑：</strong>多模态到了（GPT-4V 那一代），griefbot「和逝者对话」也冒头了，但真正的「脑 → 芯片」还是科幻。挂未决。</p>
+<p><strong>教育颠覆：</strong>AI 家教在跑，但「婴儿空白 → 顶级教师 model → 输出近似一致」那个对人类传承的担忧（李白变成韩国 kpop 遗产），还在很早期，无法结算。</p>
+<h2>三、一句话评分</h2>
+<p>末世叙事打 <strong>6 分</strong>；「约束 = 电 + 芯片」那条冷静推理打 <strong>9 分</strong>。这篇真正值钱的不是恐惧，而是当年那段不带情绪的瓶颈拆解。三年后我更愿意留下的，是后面这条：<strong>当软件几乎免费，真正稀缺、可下注的是电和芯片。</strong></p>
+<blockquote>本文为个人随笔与预言回测，不构成任何投资建议。</blockquote>`,
   },
 
   en: {
@@ -1213,6 +1263,55 @@ const translations = {
 <p>“Do not invest in companies you do not understand” is not a sentence meant to make a person look noble. It is meant to stop a person from doing stupid things.</p>
 <p>If I really want to participate, I can take a small observation position and study slowly. But I cannot turn something into a belief just because other people are making money.</p>
 <blockquote>This is a personal investment reflection and does not constitute investment advice.</blockquote>`,
+    'article.chatgpt_prophecy.list_title': 'ChatGPT Is the Real Nation-Killer: Scoring a 2023 Essay Three Years Later',
+    'article.chatgpt_prophecy.title': 'ChatGPT Is the Real Nation-Killer',
+    'article.chatgpt_prophecy.subtitle': 'A three-year backtest of a 2023 prophecy (Hit / Miss / Unsettled)',
+    'article.chatgpt_prophecy.summary': 'In March 2023 I wrote that "ChatGPT is the real nation-killing weapon." Three years later I score that prophecy with outcome scoring: the energy-and-compute bottleneck was the sharpest hit, the humanoid timeline was a miss, and mind-uploading and the education upheaval are still unsettled.',
+    'article.chatgpt_prophecy.date_display': 'June 19th, 2026',
+    'article.chatgpt_prophecy.leave_comment': 'Leave a comment',
+    'article.chatgpt_prophecy.disclaimer': 'This is a personal essay and prophecy backtest, and does not constitute investment advice.',
+    'article.chatgpt_prophecy.kicker': '<p style="color: #888; font-size: 0.9em;">AI · Prophecy backtest · Energy &amp; compute · Original written March 17, 2023</p>',
+    'article.chatgpt_prophecy.full_html': `<p><em>Editor's note: the essay below, "ChatGPT, the Real Nation-Killer," was written on March 17, 2023. More than three years later (2023-03 → 2026-06), I think the best way to read it is not as prose but as a prophecy backtest — a blind test plus outcome scoring. So this piece has two parts: first the original essay as it was, then a line-by-line self-scoring of Hit / Miss / Unsettled, kept as cold as I can.</em></p>
+<h2>I. The original essay (March 17, 2023)</h2>
+<p>Some background first: I research ML / DL models myself. In 2015 I thought CS was the future; in 2021 I thought AI was the future. But I never expected the day to arrive this fast — fast enough that nobody could possibly be ready.</p>
+<p>Among the decisive milestones of humanity's future — controlled nuclear fusion, interstellar travel, human cloning, AI silicon-based life — ChatGPT took the first step. Customer service, translation, anything that can be constrained and reduced to 0/1 code, will be replaced. But at what cost? Many commentators say it will replace workers and cause unemployment. I think that is short-sighted: the phase of replacing labor is fleeting. Once we truly enter a Cyberpunk or Detroit: Become Human mode, humans are tiny, and only a tiny elite will have a reason to survive. That is probably still 20 years away, so I will set it aside today — I just hope it is not humanity's final 20 years.</p>
+<p>The day Ke Jie was beaten by AI, Go died. The day ChatGPT autopilot is born while controlled fusion has not yet arrived is the first chapter of humanity's extinction.</p>
+<p><strong>The core of how ChatGPT replaces labor is, I believe, energy — the energy consumed by each call.</strong> As long as the price of the energy ChatGPT uses exceeds the food-energy output a human needs to eat, ordinary people still have a sliver of a chance.</p>
+<p>On day one, ChatGPT becomes the Doraemon of everyone with the resources, the energy, and the means to afford it. No matter how useless Nobita is, with ChatGPT behind him he can instantly realize every wild idea — no effort, no struggle, he just lets it pull a magic gadget out of its pocket. Microsoft Office's AI add-ins today are merely the first prototype of those gadgets. A newborn no longer needs to learn 1+1=2 first; it can just have ChatGPT solve calculus. But there is a cost: for thousands of years humanity's learning has gone 1+1 first, then calculus. ChatGPT lets a person leap over that gap, and I cannot imagine how future teenagers will learn, how childhood will be spent, what the learning curve looks like — just as with AlphaGo beating Ke Jie, a person who understands nothing about Go can beat Ke Jie's lifetime of effort.</p>
+<p>With ChatGPT, productivity is unleashed at breakneck speed. The only question: if it triggers a depression or a war, will OpenAI choose not to use this sword of Damocles? I think that is impossible. No company, no AI worker, can refuse to build the next generation of ChatGPT.</p>
+<p>Second, as long as ChatGPT is specialized into each vertical (just as it is configured not to answer borderline questions or questions about replacing humanity), it can become everyone's Doraemon within each narrow domain.</p>
+<p>Example one: you want to make videos? One click generates them, the skeletal rig is preset, and every content creator can be replaced by AI. AI can endlessly enumerate the personas users like — a Daniel Wu with 18-pack abs, a sexy Guo Degang voice, a tsundere personality, fully custom. Once the model is built it is quantitative production: a hundred thousand streamers a day, a million creators, and so-called "daily life" videos can be done entirely with photoshopping and stitching. So-called creativity, within infinite enumeration, always has a solution.</p>
+<p>Example two: in almost every hardware application scenario, as long as an expert keeps tuning its precision and correcting its errors, ChatGPT can replace humans — and its progress every minute, every second, far exceeds our imagination. Many people say "AI cannot go to jail, AI cannot replace accountants." That is nonsense — when Musk's car crashes, does Musk go to jail? Does any salesperson go to jail? It is just a price.</p>
+<p>Third, once multimodal input truly matures, combined with fMRI brain scans, there is theoretically room to imagine uploading a human brain onto a chip. Even if true uploading is impossible, you could treat a person's view on everything as a survey — each neuron a yes / no answer. Within a finite combination of tokens, AI can near-perfectly replicate everything a person says and does. The simplest product is the "digital tombstone": your relatives come to visit, you look at them, there is no end to what you can say, as if you were still alive — but in fact it is ChatGPT summarizing a conversation from all your survey answers. Combined with today's synthesized Obama voice-and-video, everyone could chat with Obama every day: learn politics from Obama in the morning, finance from Trump in the afternoon, history from Buffett at night. Everyone could do it.</p>
+<p>Based on the third point, space travel also becomes very possible — but what flies out is not humans, it is an AI like ChatGPT. Its travel range far exceeds a mega-city starship of a million people, and the cost is extremely low. It may be humanity's great chance to expand its frontier.</p>
+<p>On newborns over the next 20 years: suppose every kids' smartwatch carries a top-tier ChatGPT tuned specifically for education (just as the Apple Watch already ships with AI). Do we still need teachers? More importantly, it can accompany you for life, be trained by you for life, and become your personal Doraemon. Everyone's Doraemon is different, understands your moods, and you may not even need to talk to other people, because it is the friend who understands you best. A six-year-old girl can read Chinese poetry, understand Shakespeare, and have the AI write a Zhu Ziqing-style modern essay "The Sight of My Father's Back" in Shakespeare's voice.</p>
+<p>And all of this needs only one excellent team of teachers to tune it — maybe just a couple dozen people, a few hundred, instead of millions of teachers. But there is a catch: humanity needs many ordinary teachers to produce one excellent teacher. In ChatGPT's early days, the tuning by one top teacher is crucial — all the ordinary teachers are the basic input units, one top teacher is the model that aggregates those inputs, and then the infant becomes the input to that model. What is the output? Because the infant is blank, all outputs will be highly similar. When Li Bai no longer belongs to China but becomes a cultural heritage of Korean K-pop, what exactly will humanity learn? I cannot imagine it — a future as brilliant as the starry sky, and as dark as the starry sky.</p>
+<p>Push the timeline another 40 years, to 2060. On the day robot actuation, human muscle, and skin simulation are all perfected, paired with a perfect AI voice, the androids never rest and can work forever — what is the price of using them? Is the cost an 80% unemployment rate? Is it everyone at home in VR goggles, pedaling a bike inside a cage of virtual AI screens to charge the androids? Is it people in weaker nations left to eat the cockroach energy-blocks from Snowpiercer? I dare not imagine.</p>
+<p>Finally, the national level. I believe every country that cannot build its own ChatGPT has effectively handed a nuclear weapon to the countries that have one. Fortunately, carbon-based life can still be deterred by nukes. An American kid who has had a Doraemon since birth and an African refugee — the intelligence gap between them can no longer be closed by effort alone; but the moment the refugee also gets ChatGPT, the gap shrinks rapidly. Say the two have knowledge stocks of 1 and 0.1; add ChatGPT's 10000, and the gap between 10001 and 10000.1 becomes negligible — but the American kid may have rich experience and multiply ChatGPT geometrically, becoming 4×10000 ≫ 0.1×10000.</p>
+<p>I believe there is "a slim chance" ChatGPT's progress will not be as fast as I imagine, but it is definitely not slow. Humanity's last line of defense may be universities, hospitals, and ethics. Yet once ChatGPT blends into daily life and becomes as cheap as a glass of water, ethics will probably crumble too.</p>
+<p>The only thing limiting ChatGPT is the price of compute today — broken down into GPU prices, electricity prices, and chip production costs. I sincerely hope our chips have already approached the physical limit of humanity, even of the Earth, so that electricity, chip, and consumption prices grow exponentially and are forced to slow ChatGPT's development, until controlled fusion arrives.</p>
+<h2>II. Three-year backtest: the scorecard (June 2026)</h2>
+<p>More than three years on, I think the best way to read it is as a prophecy backtest — exactly what I now do in my lab (blind test + outcome scoring). Here is a pass through Hit / Miss / Unsettled, kept as cold as I can.</p>
+<h3>✅ The hardest hits (and bettable at the time)</h3>
+<p><strong>1. The energy thesis + compute bottleneck — the sharpest, most valuable passage in the whole essay.</strong> Back in 2023 I hard-coded the constraint as "GPU price + electricity price + chip production cost," and even hoped chips would hit a physical limit to slow AI down. Three years later this became the main plotline:</p>
+<ul>
+<li><strong>Electricity:</strong> Microsoft restarting Three Mile Island (a 20-year PPA with Constellation, Sept 2024), Amazon buying a data center next to Talen's nuclear plant, Google betting on Kairos SMRs, Oracle talking up SMR power. Electricity — not algorithms — became the hard constraint on scaling.</li>
+<li><strong>Chips:</strong> Nvidia took the world's #1 market cap; US GPU export controls on China kept tightening (H100 → H800 → cut further).</li>
+</ul>
+<p>My criterion "AI energy price &gt; human food-energy output = a sliver of a chance for ordinary people" is, in essence, exactly the token-cost vs labor-cost everyone computes today — just in different units. Turned into a position in 2023 (power / nuclear / grid + the semiconductor supply chain), this was the hardest alpha in the whole piece.</p>
+<p><strong>2. One-click mass production of video / digital humans.</strong> "A hundred thousand streamers a day," "daily-life videos stitched from photoshop" — Sora (Feb 2024) plus China's digital-human livestream commerce are already at scale. Largely delivered.</p>
+<p><strong>3. The "nuclear weapon" analogy between nations.</strong> No homegrown frontier model = handing a nuke to someone else. Sovereign AI, chip controls, the US-China AI race — all hits.</p>
+<p><strong>4. Persona-based learning</strong> ("politics from Obama in the morning... history from Buffett at night"). The best part is that I delivered this one myself: my lab now runs the "souls" of Duan Yongping / Buffett / Munger. The product I described in 2023 became my own workflow in 2026.</p>
+<h3>❌ Misses</h3>
+<p><strong>The timeline was backwards.</strong> I put androids at 2060. Instead, humanoid hardware (Optimus / Figure / Unitree) was already sprinting in 2024–25, far less conservative than I was. What I underestimated was not the software but the robot hardware.</p>
+<p><strong>The doomsday tone was too heavy.</strong> "The first chapter of humanity's extinction" — three years in, AI looks more like a tool / augmentation than replacement-plus-annihilation. I had hedged that the replacement phase would be "fleeting," but in reality the transition is longer and gentler than I wrote.</p>
+<p><strong>Using controlled fusion as the gate — wrong.</strong> I counted on exponentially rising compute prices to slow AI until fusion arrived. In reality AI did not wait for fusion; it went straight out and bought fission power. NIF achieved ignition in Dec 2022, but commercialization is still far off.</p>
+<h3>⏳ Not settled yet</h3>
+<p><strong>Mind uploading / digital tombstone:</strong> multimodality arrived (the GPT-4V generation), and griefbots that "talk with the deceased" have surfaced, but a real "brain → chip" is still sci-fi. Pending.</p>
+<p><strong>Education upheaval:</strong> AI tutors are running, but the "blank infant → top-teacher model → near-identical outputs" worry about human inheritance (Li Bai becoming Korean K-pop heritage) is still very early and cannot be settled.</p>
+<h2>III. One-line score</h2>
+<p>The doomsday narrative scores <strong>6/10</strong>; the cool reasoning that "the constraint = electricity + chips" scores <strong>9/10</strong>. What is truly valuable here is not the fear, but that emotionless dissection of the bottleneck. Three years later, the line I would rather keep is the latter: <strong>when software is nearly free, the truly scarce and bettable things are electricity and chips.</strong></p>
+<blockquote>This is a personal essay and prophecy backtest, and does not constitute investment advice.</blockquote>`,
     // Navigation
     'nav.logo': 'Yanda Cheng',
     'nav.home': 'Home',
@@ -1268,6 +1367,7 @@ const translations = {
     'contact.dm.success': 'Thanks — your message was sent.',
 
     'home.about.title': 'About Me',
+    'home.skills.title': 'Focus Areas',
     'home.news.title': 'News',
     'home.projects': 'Selected Projects',
     'home.publications': 'Publications',

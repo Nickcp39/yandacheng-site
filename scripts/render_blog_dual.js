@@ -42,7 +42,8 @@ Promise.all([
     '20260122phd_career_transition.html': 'article.phd_career_transition.title',
     '20260315_startup_ten_years.html': 'article.startup_ten_years.title',
     '20260429_circle_of_competence_sandisk_nebius.html': 'article.circle_competence.list_title',
-    '20260620_business_integrity.html': 'article.business_integrity.title'
+    '20260620_business_integrity.html': 'article.business_integrity.title',
+    '20260619_chatgpt_prophecy_scorecard.html': 'article.chatgpt_prophecy.list_title'
   };
 
   const articleSummaryKeyMap = {
@@ -63,7 +64,8 @@ Promise.all([
     '20260122phd_career_transition.html': 'article.phd_career_transition.summary',
     '20260315_startup_ten_years.html': 'article.startup_ten_years.summary',
     '20260429_circle_of_competence_sandisk_nebius.html': 'article.circle_competence.summary',
-    '20260620_business_integrity.html': 'article.business_integrity.summary'
+    '20260620_business_integrity.html': 'article.business_integrity.summary',
+    '20260619_chatgpt_prophecy_scorecard.html': 'article.chatgpt_prophecy.summary'
   };
 
   const timeline = [];

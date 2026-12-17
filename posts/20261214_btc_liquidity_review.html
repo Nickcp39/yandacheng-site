@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于今年的 BTC 和明年上半年的美股</title>
+  <meta name="description" content="又翻了一下去年年底写的 BTC 和美债。思路我觉得大体是对的，时间估早了几个月。顺便记一下我对明年上半年美股的看法。">
+  <meta name="author" content="程彦达">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="关于今年的 BTC 和明年上半年的美股">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style_blog.css">
+  <style>
+    .review main { max-width: 710px; margin: 1.5rem auto 4rem; padding: 0 24px; }
+    .review article { font: 17px/1.95 var(--font-primary, sans-serif); }
+    .review header { margin-bottom: 1.8rem; border-bottom: 1px solid var(--color-border-subtle); }
+    .review .byline, .review .foot { font-size: 14px; color: var(--color-text-secondary); }
+    .review h1 { margin: .72rem 0 1.25rem; font-size: clamp(1.65rem, 4.3vw, 2.17rem); line-height: 1.38; }
+    .review p { margin: 0 0 1.12em; text-wrap: pretty; }
+    .review article a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: .2em; }
+    .review .foot { margin-top: 2.3rem; border-top: 1px solid var(--color-border-subtle); padding-top: 1rem; }
+    @media (max-width: 560px) {
+      .review main { margin-top: .75rem; padding: 0 18px; }
+      .review article { font-size: 16px; line-height: 1.86; }
+    }
+    @media print {
+      body.review { padding: 0; }
+      #navbar-placeholder, .review .foot { display: none; }
+    }
+  </style>
+</head>
+<body class="review">
+  <div id="navbar-placeholder"></div>
+  <script>
+    if (location.protocol === 'file:') {
+      document.body.style.paddingTop = '12px';
+    } else {
+      fetch('../navbar.html').then(r => r.ok ? r.text() : '').then(html => {
+        document.getElementById('navbar-placeholder').innerHTML = html;
+        if (window.attachLanguageButtonListeners) window.attachLanguageButtonListeners();
+      });
+    }
+  </script>
+  <script src="../scripts/i18n.js"></script>
+  <script src="../scripts/nav-island.js" defer></script>
+  <main>
+    <article>
+      <header>
+        <div class="byline"><a href="../blog_yc.html">投资随笔</a>　程彦达　<time datetime="2026-12-14">2026 年 12 月 14 日</time></div>
+        <h1>关于今年的 BTC 和明年上半年的美股</h1>
+      </header>
+
+      <p>最近 BTC 跌得有点夸张了。前几天我又在算，现在挖一个 BTC 到底要多少钱，顺便把前几轮熊市最低点和当时矿机的关机价翻出来看了一遍。</p>
+
+      <p>这两天整个美股也迎来了一波比较大的回调。我还是觉得跟美债、流动性有很大的关系。又翻了一下<a href="20251230btc_yield_spread_crash.html">去年年底写的那篇文章</a>，快一年了。</p>
+
+      <p>现在回头看，我觉得当时的思路大体是对的。最大的问题是我把时间估早了几个月。这个其实也挺正常的。</p>
+
+      <p>去年底我觉得 BTC 再有一两个月就会跌到六万美金，这个倒是挺准，二月份就到了。我当时还觉得，差不多到四月份这一轮也就跌完了。现在都十二月份了，我还在算矿机的关机价。</p>
+
+      <p>我又看了看<a href="20260429_circle_of_competence_sandisk_nebius.html">四月份写 SanDisk 和 Nebius 的那篇文章</a>。当时我还在想，“如果 BTC 横盘两年，而 AI 股票一直涨，我是不是会越来越难受？”</p>
+
+      <p>这两篇文章放在一起看，倒是挺真实的。我一边觉得年中美债可能要出问题，一边看着 AI 的股票一直涨，又觉得自己错过了很多机会。</p>
+
+      <p>站在十二月份往回看，早几个月晚几个月，好像没什么区别。自己拿着仓位在里面过这几个月，区别就很大了。</p>
+
+      <p>去年我想的是，BTC 进入熊市，稳定币跟着缩表，买短期美债的钱就少了。再加上日本加息，美国自己还要不停地发债，我觉得年中美债市场总有个地方要“漏水”。</p>
+
+      <p>其实到了年中，<a href="https://defillama.com/stablecoins">稳定币</a>已经缩过一轮了，<a href="https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html">日本持有的美债</a>也少了不少。后来十年期美债收益率都上了 5%，美股还在创新高。等到最近美股真跌下来的时候，<a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">十年期美债收益率</a>反倒在往下走。</p>
+
+      <p>所以现在要说是稳定币缩表把美股带崩了，我觉得也挺牵强的。我倒是越来越在意，这么高的利率维持这么久，到底谁还借得起钱。</p>
+
+      <p>我自己做 AI，也买过显卡。缺卡的时候，连我自己买的显卡都翻倍了，这个我很有体感。但假如当时买显卡的钱是我借的，每个月要付利息，指望把卡租出去，过几年连本带利赚回来，我大概每天都得关心下一代显卡什么时候出来。</p>
+
+      <p>最近 <a href="https://www.afp.com/en/nscale-funding-squeeze-halts-work-giant-us-data-center">Nscale 在美国盖的数据中心</a>就停下来等融资了。我依然很看好 AI，但一家拿自己赚的钱买卡的公司，和一家借钱买卡、盖机房、再把算力租出去的公司，利率在这个位置多待一年，对它们的影响差得太远了。</p>
+
+      <p>明年上半年我觉得美联储也没什么太好的选择。降息容易把通胀又搞起来，继续加息，美国政府自己发那么多债要付利息，企业到期的债也要借新还旧。今天加的息，有的公司明天就受影响，有的公司过两年才需要重新借钱。等到大家都觉得利率太高了，前面加的息可能还有一部分没体现出来。</p>
+
+      <p>所以我倾向于明年上半年利率会反复波动，甚至美联储加了息又降，降了又加，我都不觉得奇怪。大体上还是明着鹰，暗地里要放水，给市场补流动性。这个月刚刚<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">加完息</a>，<a href="https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details">纽约联储又开始安排买短债补准备金</a>了。我估计明年这种事情会经常看到。</p>
+
+      <p>对美股我反而没那么悲观。我还是觉得 AI 这几年的发展会让一批公司实实在在地多赚很多钱。利率来回折腾，市场愿意给它们多少倍估值也会跟着变。两件事情放在一起，<strong>我觉得明年上半年大概率是个猴市，上蹿下跳，总体向上。</strong></p>
+
+      <p>当然，真走成这样，估计我又会有好几次和今年四月份一样，看着别人的股票一直涨，怀疑自己是不是买错了。</p>
+
+      <p class="foot"><a href="20251230btc_yield_spread_crash.html">去年写的 BTC 和美债</a>　·　<a href="../blog_yc.html">返回博客</a></p>
+    </article>
+  </main>
+</body>
+</html>
